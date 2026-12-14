@@ -1,5 +1,20 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+a {
+  color: #0000EE;
+  text-decoration: underline;
+}
+
+button {
+  background-color: #f0f0f0;
+  color: #000000;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
 }
